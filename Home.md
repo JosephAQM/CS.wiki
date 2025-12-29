@@ -106,8 +106,8 @@
     <td align="center"><b>Aim</b></td>
   </tr>
   <tr>
-    <td><img src="/JosephAQM/CS/raw/main/inferno/t/top_banana_he_pos" /></td>
-    <td><img src="/JosephAQM/CS/raw/main/inferno/t/top_banana_he_aim"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/top_banana_he_pos.png" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/top_banana_he_aim.png"/></td>
   </tr>
   <tr>
     <td align="center"><i>Jam self into corner text</i></td>
@@ -115,9 +115,23 @@
   </tr>
 </table>
 
-b_site_flash1.png
-
-* **Banana HE & Safe Flash** 🔗 [HE Link](https://jumpthrow.pro/nades/0197ce86-6ae2-76ee-adeb-33ea601d9e8a) | [Flash Link](https://jumpthrow.pro/nades/0197c7a7-251c-72aa-9d21-93183d019486)
+<table>
+  <tr>
+    <th colspan="2">Apps God Flash</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/apps_god_flash_pos.png" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/apps_god_flash_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Stand against pole (right of green exit sign)</i></td>
+    <td align="center"><i>Crouch Left Click Throw</i></td>
+  </tr>
+</table>
 
 #### Apps Lurk
 * **Balcony Smoke/Flash** 🔗 [Smoke](https://jumpthrow.pro/nades/0197ab3b-4b70-715e-a6b9-3cbd52578ef6) | [Flash](https://jumpthrow.pro/nades/0197afaf-4c6e-7587-9208-2d708d67640c)
@@ -134,6 +148,68 @@ b_site_flash1.png
 * **Mid:** [Deep Mid Smoke](https://jumpthrow.pro/nades/0197aee3-171d-7723-ac96-2fb1db3aab43) (Take apps/alt) | [Nade Deep](https://jumpthrow.pro/nades/0197aeee-fc0e-75a9-8900-575a2e8b014e)
 
 </details>
+
+## 🏙️ Mirage
+# 🔥 Inferno
+<details>
+<summary>🔴 Terrorist Side</summary>
+
+## Mid
+
+<table>
+  <tr>
+    <th colspan="2">💨 Window Smoke (Incl. Boost)</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim.png"/>
+<details>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim_zoom.png"/>Aim just above the second icon.</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jem self into corner text</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+## A Site
+
+## B Site
+
+</details>
+
+<details>
+<summary>🔵 Counter-Terrorist Side</summary>
+
+
+
+</details>
+
+### 🔴 Terrorist Side
+#### Mid
+* **Top Mid Smoke:** [Link](https://jumpthrow.pro/nades/0197a96d-c551-77ea-94fb-c01f7bf280da)
+* **Window Smoke:** [Link](https://jumpthrow.pro/nades/0197a96f-4a03-732d-b1a0-f456600a6101)
+
+#### Apartment
+* **Cat Smoke:** [Link](https://jumpthrow.pro/nades/0197cd67-91e7-775c-ba85-311bc30e6ea8)
+* **Van Molly:** [Link](https://jumpthrow.pro/nades/0197a9bb-1640-71fe-9ecd-b9599107d941)
+* **Site Flash:** [Standard](https://jumpthrow.pro/nades/0197cbf6-a16b-706c-9085-492969ee0822) | [Safer](https://jumpthrow.pro/nades/0197ab35-3d52-768e-adb9-5bc77af30934)
+* **Catwalk:** [HE](https://jumpthrow.pro/nades/0197cce4-32a2-753b-98fc-ff75c31ef686) | [Flash](https://jumpthrow.pro/nades/0197afa2-46d2-709f-8e3f-a08aecaaed6c)
+
+#### A Site
+* **Stairs Smoke (Mid-Click):** [Link](https://jumpthrow.pro/nades/0197a975-aaf0-747f-b66d-3ce4a3c5e815)
+* **Jungle Smoke:** [Link](https://jumpthrow.pro/nades/0197a96e-b602-775c-b85a-8e7686bf7284)
+* **CT Smoke:** [Link](https://jumpthrow.pro/nades/0197a9be-08fe-7510-a519-6b020228ca01)
+* **God Flash:** [Link](https://jumpthrow.pro/nades/0197ad4f-c728-7112-99ac-428b6ed63845)
+
+### 🔵 Counter-Terrorist Side
+* **Connector Lurk Smoke:** [Link](https://jumpthrow.pro/nades/0197a96e-254a-777a-bef6-fd00e2709679)
+* **CT HE (from Jungle):** [Link](https://jumpthrow.pro/nades/0197afa2-4bb4-75fe-a678-369b76b7c50e)
+* **Timings:** Top Mid (8s) | A Ramp (8s) | B Apps (13s) | B Short (12s)
 
 
 ## 🎢 Overpass
@@ -221,31 +297,4 @@ b_site_flash1.png
 * **B Ramp Molly (12s):** [Link](https://jumpthrow.pro/nades/0197a96d-64fd-70be-bf42-ac9feac82c97)
 </details>
 
----
 
-## 🏙️ Mirage
-<details>
-<summary>Click to view Mirage Lineups</summary>
-
-### 🔴 Terrorist Side
-#### Mid
-* **Top Mid Smoke:** [Link](https://jumpthrow.pro/nades/0197a96d-c551-77ea-94fb-c01f7bf280da)
-* **Window Smoke:** [Link](https://jumpthrow.pro/nades/0197a96f-4a03-732d-b1a0-f456600a6101)
-
-#### Apartment
-* **Cat Smoke:** [Link](https://jumpthrow.pro/nades/0197cd67-91e7-775c-ba85-311bc30e6ea8)
-* **Van Molly:** [Link](https://jumpthrow.pro/nades/0197a9bb-1640-71fe-9ecd-b9599107d941)
-* **Site Flash:** [Standard](https://jumpthrow.pro/nades/0197cbf6-a16b-706c-9085-492969ee0822) | [Safer](https://jumpthrow.pro/nades/0197ab35-3d52-768e-adb9-5bc77af30934)
-* **Catwalk:** [HE](https://jumpthrow.pro/nades/0197cce4-32a2-753b-98fc-ff75c31ef686) | [Flash](https://jumpthrow.pro/nades/0197afa2-46d2-709f-8e3f-a08aecaaed6c)
-
-#### A Site
-* **Stairs Smoke (Mid-Click):** [Link](https://jumpthrow.pro/nades/0197a975-aaf0-747f-b66d-3ce4a3c5e815)
-* **Jungle Smoke:** [Link](https://jumpthrow.pro/nades/0197a96e-b602-775c-b85a-8e7686bf7284)
-* **CT Smoke:** [Link](https://jumpthrow.pro/nades/0197a9be-08fe-7510-a519-6b020228ca01)
-* **God Flash:** [Link](https://jumpthrow.pro/nades/0197ad4f-c728-7112-99ac-428b6ed63845)
-
-### 🔵 Counter-Terrorist Side
-* **Connector Lurk Smoke:** [Link](https://jumpthrow.pro/nades/0197a96e-254a-777a-bef6-fd00e2709679)
-* **CT HE (from Jungle):** [Link](https://jumpthrow.pro/nades/0197afa2-4bb4-75fe-a678-369b76b7c50e)
-* **Timings:** Top Mid (8s) | A Ramp (8s) | B Apps (13s) | B Short (12s)
-</details>

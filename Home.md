@@ -62,7 +62,7 @@
 
 <table>
   <tr>
-    <th colspan="2">Oranges Molly</th>
+    <th colspan="2">🔥 Oranges Molly</th>
   </tr>
   <tr>
     <td align="center"><b>Position</b></td>
@@ -81,23 +81,26 @@
 
 <table>
   <tr>
-    <th colspan="2">New Box Molly</th>
+    <th colspan="2">B Site God Flash (Team safe until Oranges)</th>
   </tr>
   <tr>
     <td align="center"><b>Position</b></td>
     <td align="center"><b>Aim</b></td>
   </tr>
   <tr>
-    <td><img src="/JosephAQM/CS/raw/main/inferno/t/oranges_pos.png" /></td>
-    <td><img src="/JosephAQM/CS/raw/main/inferno/t/newbox_molly_aim.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/ct_pos.png" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/b_site_flash1"/></td>
   </tr>
   <tr>
-    <td align="center"><i>Jam self into corner</i></td>
+    <td align="center"><i>Stand centered with "GAS" text</i></td>
     <td align="center"><i>Left Click Throw</i></td>
   </tr>
 </table>
 
-* **Dark Molly** 🔗 [Link](https://jumpthrow.pro/nades/0197a9ac-810f-70c1-bf86-8873b332e988)
+
+
+b_site_flash1.png
+
 * **Banana HE & Safe Flash** 🔗 [HE Link](https://jumpthrow.pro/nades/0197ce86-6ae2-76ee-adeb-33ea601d9e8a) | [Flash Link](https://jumpthrow.pro/nades/0197c7a7-251c-72aa-9d21-93183d019486)
 
 #### Apps Lurk

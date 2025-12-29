@@ -23,7 +23,7 @@
 
 <table>
   <tr>
-    <th colspan="2">💨 CT Smoke</th>
+    <th colspan="2">💨 CT Smoke (Incl. Boost)</th>
   </tr>
   <tr>
     <td align="center"><b>Position</b></td>
@@ -39,10 +39,49 @@
   </tr>
 </table>
 
-</details>
 
-* **Coffin Smoke** ![Coffin Smoke](images/inferno/t_coffin_smoke.png)  
-  🔗 [Jumpthrow Link](https://jumpthrow.pro/nades/0197a978-94a4-733c-9750-bafdd23fe874)
+<table>
+  <tr>
+    <th colspan="2">💨 Coffin Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/coffin_pos.png" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/coffin_aim.png" /> <details>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/inferno/t/coffin_aim_zoom.png" /</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam self into corner</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">Oranges Molly</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/oranges_pos.png" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/oranges_aim.png" /> <details>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/inferno/t/oranges_aim_zoom.png" /</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam self into corner</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
+
+
+
+
 * **Oranges Molly** 🔗 [Link](https://jumpthrow.pro/nades/0197a9ac-810f-70c1-bf86-8873b332e988)
 * **Dark Molly** 🔗 [Link](https://jumpthrow.pro/nades/0197a9ac-810f-70c1-bf86-8873b332e988)
 * **Banana HE & Safe Flash** 🔗 [HE Link](https://jumpthrow.pro/nades/0197ce86-6ae2-76ee-adeb-33ea601d9e8a) | [Flash Link](https://jumpthrow.pro/nades/0197c7a7-251c-72aa-9d21-93183d019486)
@@ -52,12 +91,17 @@
 * **Pit Molly** 🔗 [Link](https://jumpthrow.pro/nades/019869d0-9545-7329-ab78-9bb7daa838ac)
 * **Balcony & Under Molly** 🔗 [Link](https://jumpthrow.pro/nades/0197cd7a-7b91-720f-9ffb-d4c5e383ec68)
 
-### 🔵 Counter-Terrorist Side
+</details>
+
+<details>
+<summary>🔵 Counter-Terrorist Side</summary>
+
+### 
 * **Banana (11s):** [Fast HE](https://jumpthrow.pro/nades/0197acc5-ad2a-73b7-a854-3ec78a1a7fe4) | [Setup HE](https://jumpthrow.pro/nades/01995f68-362a-7458-84be-3fef2bed0e87)
 * **Mid:** [Deep Mid Smoke](https://jumpthrow.pro/nades/0197aee3-171d-7723-ac96-2fb1db3aab43) (Take apps/alt) | [Nade Deep](https://jumpthrow.pro/nades/0197aeee-fc0e-75a9-8900-575a2e8b014e)
 
+</details>
 
----
 
 ## 🎢 Overpass
 <details>

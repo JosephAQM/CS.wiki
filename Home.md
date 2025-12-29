@@ -6,11 +6,13 @@
 > * **Retakes (CT):** Wait for the team. Group up and hit the site together.
 
 ---
-
+<!--
 ## 📍 Quick Navigation
 [**Inferno**](#-inferno) | [**Overpass**](#-overpass) | [**Nuke**](#-nuke) | [**Dust 2**](#-dust-2) | [**Ancient**](#-ancient) | [**Mirage**](#-mirage)
 
 ---
+
+-->
 
 ## 🔥 Inferno
 <details>

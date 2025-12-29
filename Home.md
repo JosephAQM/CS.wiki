@@ -51,7 +51,7 @@
   <tr>
     <td><img src="/JosephAQM/CS/raw/main/inferno/t/coffin_pos.png" /></td>
     <td><img src="/JosephAQM/CS/raw/main/inferno/t/coffin_aim.png" /> <details>
-<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/inferno/t/coffin_aim_zoom.png" /</details></td>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/inferno/t/coffin_aim_zoom.png"/>Aim at bottom right of the crack.</details></td>
   </tr>
   <tr>
     <td align="center"><i>Jam self into corner</i></td>
@@ -71,7 +71,7 @@
   <tr>
     <td><img src="/JosephAQM/CS/raw/main/inferno/t/oranges_pos.png" /></td>
     <td><img src="/JosephAQM/CS/raw/main/inferno/t/oranges_aim.png" /> <details>
-<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/inferno/t/oranges_aim_zoom.png" /</details></td>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/inferno/t/oranges_aim_zoom.png"/>Aim just right of the pipe.</details></td>
   </tr>
   <tr>
     <td align="center"><i>Jam self into corner</i></td>
@@ -79,10 +79,24 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th colspan="2">New Box Molly</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/oranges_pos.png" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/newbox_molly_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam self into corner</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
 
-
-
-* **Oranges Molly** 🔗 [Link](https://jumpthrow.pro/nades/0197a9ac-810f-70c1-bf86-8873b332e988)
 * **Dark Molly** 🔗 [Link](https://jumpthrow.pro/nades/0197a9ac-810f-70c1-bf86-8873b332e988)
 * **Banana HE & Safe Flash** 🔗 [HE Link](https://jumpthrow.pro/nades/0197ce86-6ae2-76ee-adeb-33ea601d9e8a) | [Flash Link](https://jumpthrow.pro/nades/0197c7a7-251c-72aa-9d21-93183d019486)
 

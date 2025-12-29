@@ -89,7 +89,7 @@
   </tr>
   <tr>
     <td><img src="/JosephAQM/CS/raw/main/inferno/t/ct_pos.png" /></td>
-    <td><img src="/JosephAQM/CS/raw/main/inferno/t/b_site_flash1"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/b_site_flash1_aim.png"/></td>
   </tr>
   <tr>
     <td align="center"><i>Stand centered with "GAS" text</i></td>
@@ -97,7 +97,23 @@
   </tr>
 </table>
 
-
+<table>
+  <tr>
+    <th colspan="2">Top Banana HE from Barrels</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/top_banana_he_pos" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/top_banana_he_aim"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam self into corner text</i></td>
+    <td align="center"><i>Running Left Click Throw</i></td>
+  </tr>
+</table>
 
 b_site_flash1.png
 

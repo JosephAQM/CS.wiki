@@ -20,7 +20,7 @@
 
 ### 🔴 Terrorist Side
 #### Banana
-* **CT Smoke** ![CT Smoke](inferno/t/ct_pos.png)
+* **CT Smoke** ![CT Smoke](CS/inferno/t/ct_pos.png)
   🔗 [Jumpthrow Link](https://jumpthrow.pro/nades/0197a976-c070-7548-8dee-66ef4774ee8e)
 * **Coffin Smoke** ![Coffin Smoke](images/inferno/t_coffin_smoke.png)  
   🔗 [Jumpthrow Link](https://jumpthrow.pro/nades/0197a978-94a4-733c-9750-bafdd23fe874)

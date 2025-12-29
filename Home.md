@@ -15,17 +15,32 @@
 
 -->
 
-## 🔥 Inferno
+# 🔥 Inferno
 <details>
-<summary>Click to view Inferno Lineups</summary>
+<summary>🔴 Terrorist Side</summary>
 
-### 🔴 Terrorist Side
-#### Banana
-* **CT Smoke** 
+## Banana
 
-![CT Smoke](inferno/t/ct_pos.png)
+<table>
+  <tr>
+    <th colspan="2">💨 CT Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/ct_pos.png" /></td>
+    <td><img src="/JosephAQM/CS/raw/main/inferno/t/ct_aim.png" /></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Stand centered with "GAS" text</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
 
-  🔗 [Jumpthrow Link](https://jumpthrow.pro/nades/0197a976-c070-7548-8dee-66ef4774ee8e)
+</details>
+
 * **Coffin Smoke** ![Coffin Smoke](images/inferno/t_coffin_smoke.png)  
   🔗 [Jumpthrow Link](https://jumpthrow.pro/nades/0197a978-94a4-733c-9750-bafdd23fe874)
 * **Oranges Molly** 🔗 [Link](https://jumpthrow.pro/nades/0197a9ac-810f-70c1-bf86-8873b332e988)
@@ -40,7 +55,7 @@
 ### 🔵 Counter-Terrorist Side
 * **Banana (11s):** [Fast HE](https://jumpthrow.pro/nades/0197acc5-ad2a-73b7-a854-3ec78a1a7fe4) | [Setup HE](https://jumpthrow.pro/nades/01995f68-362a-7458-84be-3fef2bed0e87)
 * **Mid:** [Deep Mid Smoke](https://jumpthrow.pro/nades/0197aee3-171d-7723-ac96-2fb1db3aab43) (Take apps/alt) | [Nade Deep](https://jumpthrow.pro/nades/0197aeee-fc0e-75a9-8900-575a2e8b014e)
-</details>
+
 
 ---
 

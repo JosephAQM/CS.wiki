@@ -149,8 +149,7 @@
 
 </details>
 
-## 🏙️ Mirage
-# 🔥 Inferno
+# 🏙️ Mirage
 <details>
 <summary>🔴 Terrorist Side</summary>
 
@@ -185,8 +184,26 @@
     <td align="center"><b>Aim</b></td>
   </tr>
   <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/left_garbage_corner_pos.png"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/top_mid_cross_smoke.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/right_garbage_corner_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/top_mid_cross_smoke_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam self into corner text</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">💨 Connector Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/right_garbage_corner_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/connector_aim.png"/></td>
   </tr>
   <tr>
     <td align="center"><i>Jam self into corner text</i></td>

@@ -166,8 +166,7 @@
   <tr>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_pos.png"/></td>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim.png"/>
-<details>
-<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim_zoom.png"/><br>Aim just above the second icon.</details></td>
+<details><summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim_zoom.png"/><br>Aim just above the second icon.</details></td>
   </tr>
   <tr>
     <td align="center"><i>Jam self into corner text</i></td>
@@ -212,6 +211,23 @@
 </table>
 
 ## A Site
+<table>
+  <tr>
+    <th colspan="2">💨 Stairs Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos.png"/><details><summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos_zoom_out.png"/><br>Align horizontally with the corner of the wall trim below the crosshair. Align vertically with the top of the dark spot on the wood to the right of the crosshair.</details></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim.png"/><details><summary><i>Zoom In</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim_zoom.png"/><br>Jump up the first ledge and move up against the wall.</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Align self against middle of wall trip</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
 
 ## B Site
 

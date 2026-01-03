@@ -220,8 +220,8 @@
     <td align="center"><b>Aim</b></td>
   </tr>
   <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos.png"/><details><summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos_zoom_out.png"/><br>Align horizontally with the corner of the wall trim below the crosshair. Align vertically with the top of the dark spot on the wood to the right of the crosshair.</details></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim.png"/><details><summary><i>Zoom In</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim_zoom.png"/><br>Jump up the first ledge and move up against the wall.</details></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos.png"/><details><summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos_zoom_out.png"/><br>Jump up the first ledge and move up against the wall.</details></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim.png"/><details><summary><i>Zoom In</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim_zoom.png"/><br>Align horizontally with the corner of the wall trim below the crosshair. Align vertically with the top of the dark spot on the wood to the right of the crosshair.</details></td>
   </tr>
   <tr>
     <td align="center"><i>Align self against middle of wall trip</i></td>
@@ -229,7 +229,96 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th colspan="2">💨 Ticket Smoke (on box)</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_aim.png"/><details><summary><i>Zoom In</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_aim_zoom.png"/><br>Aim at center of the pole.</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Align self against middle of wall trip</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">💨 Jungle Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam self into corner of the last wall trim</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">🌟 A-Site Lamp Flash</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/a_site_lamp_flash_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/a_site_lamp_flash_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Stand against middle of the door</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
+
 ## B Site
+<table>
+  <tr>
+    <th colspan="2">🌟 B-Site God Flash (All but Short)</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_1_pospng"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_1_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Line up with pole with back against the wall</i></td>
+    <td align="center"><i>Running Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">🌟 B-Site God Flash 2</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_2_pospng"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_2_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Line up against middle pole</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
 
 </details>
 

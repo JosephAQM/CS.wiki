@@ -158,7 +158,7 @@
 
 <table>
   <tr>
-    <th colspan="2">💨 Window Smoke (Incl. Boost)</th>
+    <th colspan="2">💨 Window Smoke</th>
   </tr>
   <tr>
     <td align="center"><b>Position</b></td>
@@ -168,11 +168,29 @@
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_pos.png"/></td>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim.png"/>
 <details>
-<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim_zoom.png"/>Aim just above the second icon.</details></td>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim_zoom.png"/><br>Aim just above the second icon.</details></td>
   </tr>
   <tr>
-    <td align="center"><i>Jem self into corner text</i></td>
+    <td align="center"><i>Jam self into corner text</i></td>
     <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">💨 Top Mid Cross Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/left_garbage_corner_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/top_mid_cross_smoke.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam self into corner text</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
   </tr>
 </table>
 

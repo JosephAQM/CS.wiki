@@ -295,6 +295,26 @@
 
 <table>
   <tr>
+    <th colspan="2">💨 Market Window Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/market_window_smoke_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/market_window_smoke_aim.png"/><details>
+<summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/market_window_smoke_aim_zoom.png"/>
+<br>Aim at shadow corner</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam into corner</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th colspan="2">🌟 B-Site God Flash (All but Cat)</th>
   </tr>
   <tr>

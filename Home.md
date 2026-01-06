@@ -195,6 +195,65 @@
 </table>
 
 ## A Site
+<table>
+  <tr>
+    <th colspan="2">💨 Ticket Smoke (on top of box)</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_aim.png"/><details>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_aim_zoom.png"/>
+<br>Aim at middle of the stick.</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Align with Center of the corner</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">💨 Stairs Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim.png"/><details>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim_zoom.png"/>
+<br>Align with top of dark mark on the wooden pole.</details></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Align with Center of the wall trim</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">💨 Jungle Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_pos.png"/><details>
+<summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_pos_zoom_out.png"/>
+<br>Jam into corner of wall trim.</details></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Align with Center of the wall trim</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
 
 ## B Site
 

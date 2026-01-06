@@ -277,6 +277,23 @@
 =========== WORKING AREA ============
 
 ## B Site
+<table>
+  <tr>
+    <th colspan="2">💨 Cat Smoke</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/cat_smoke_from_apps_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/cat_smoke_from_apps_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Jam into corner</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
 
 </details>
 

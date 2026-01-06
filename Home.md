@@ -110,7 +110,7 @@
     <td><img src="/JosephAQM/CS/raw/main/inferno/t/top_banana_he_aim.png"/></td>
   </tr>
   <tr>
-    <td align="center"><i>Jam self into corner text</i></td>
+    <td align="center"><i>Jam self into corner</i></td>
     <td align="center"><i>Running Left Click Throw</i></td>
   </tr>
 </table>
@@ -149,7 +149,7 @@
 
 </details>
 
-# 🏙️ Mirage
+## 🏙️ Mirage
 <details>
 <summary>🔴 Terrorist Side</summary>
 
@@ -157,7 +157,7 @@
 
 <table>
   <tr>
-    <th colspan="2">💨 Window Smoke</th>
+    <th colspan="2">💨 Window Smoke (Incl. Boost)</th>
   </tr>
   <tr>
     <td align="center"><b>Position</b></td>
@@ -166,159 +166,37 @@
   <tr>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_pos.png"/></td>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim.png"/>
-<details><summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim_zoom.png"/><br>Aim just above the second icon.</details></td>
+<details>
+<summary><i>Zoom</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim_zoom.png"/>
+<br>Aim just above the second icon.</details></td>
   </tr>
   <tr>
-    <td align="center"><i>Jam self into corner text</i></td>
+    <td align="center"><i>Jam self into corner</i></td>
     <td align="center"><i>Left Click Jump Throw</i></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan="2">💨 Top Mid Cross Smoke</th>
+    <th colspan="2">💨 Top Mid Smoke (Incl. Boost)</th>
   </tr>
   <tr>
     <td align="center"><b>Position</b></td>
     <td align="center"><b>Aim</b></td>
   </tr>
   <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/right_garbage_corner_pos.png"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/top_mid_cross_smoke_aim.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/left_garbage_corner_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/window_smoke1_aim.png"/></td>
   </tr>
   <tr>
-    <td align="center"><i>Jam self into corner text</i></td>
-    <td align="center"><i>Left Click Throw</i></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th colspan="2">💨 Connector Smoke</th>
-  </tr>
-  <tr>
-    <td align="center"><b>Position</b></td>
-    <td align="center"><b>Aim</b></td>
-  </tr>
-  <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/right_garbage_corner_pos.png"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/connector_aim.png"/></td>
-  </tr>
-  <tr>
-    <td align="center"><i>Jam self into corner text</i></td>
-    <td align="center"><i>Left Click Throw</i></td>
+    <td align="center"><i>Jam self into corner</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
   </tr>
 </table>
 
 ## A Site
-<table>
-  <tr>
-    <th colspan="2">💨 Stairs Smoke</th>
-  </tr>
-  <tr>
-    <td align="center"><b>Position</b></td>
-    <td align="center"><b>Aim</b></td>
-  </tr>
-  <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos.png"/><details><summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_pos_zoom_out.png"/><br>Jump up the first ledge and move up against the wall.</details></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim.png"/><details><summary><i>Zoom In</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/stairs_smoke_aim_zoom.png"/><br>Align horizontally with the corner of the wall trim below the crosshair. Align vertically with the top of the dark spot on the wood to the right of the crosshair.</details></td>
-  </tr>
-  <tr>
-    <td align="center"><i>Align self against middle of wall trip</i></td>
-    <td align="center"><i>Left Click Throw</i></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th colspan="2">💨 Ticket Smoke (on box)</th>
-  </tr>
-  <tr>
-    <td align="center"><b>Position</b></td>
-    <td align="center"><b>Aim</b></td>
-  </tr>
-  <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_pos.png"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_aim.png"/><details><summary><i>Zoom In</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/ticket_smoke_aim_zoom.png"/><br>Aim at center of the pole.</details></td>
-  </tr>
-  <tr>
-    <td align="center"><i>Align self against middle of wall trip</i></td>
-    <td align="center"><i>Left Click Jump Throw</i></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th colspan="2">💨 Jungle Smoke</th>
-  </tr>
-  <tr>
-    <td align="center"><b>Position</b></td>
-    <td align="center"><b>Aim</b></td>
-  </tr>
-  <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_pos.png"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_aim.png"/></td>
-  </tr>
-  <tr>
-    <td align="center"><i>Jam self into corner of the last wall trim</i></td>
-    <td align="center"><i>Left Click Throw</i></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th colspan="2">🌟 A-Site Lamp Flash</th>
-  </tr>
-  <tr>
-    <td align="center"><b>Position</b></td>
-    <td align="center"><b>Aim</b></td>
-  </tr>
-  <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/a_site_lamp_flash_pos.png"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/a_site_lamp_flash_aim.png"/></td>
-  </tr>
-  <tr>
-    <td align="center"><i>Stand against middle of the door</i></td>
-    <td align="center"><i>Left Click Throw</i></td>
-  </tr>
-</table>
 
 ## B Site
-<table>
-  <tr>
-    <th colspan="2">🌟 B-Site God Flash (All but Short)</th>
-  </tr>
-  <tr>
-    <td align="center"><b>Position</b></td>
-    <td align="center"><b>Aim</b></td>
-  </tr>
-  <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_1_pospng"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_1_aim.png"/></td>
-  </tr>
-  <tr>
-    <td align="center"><i>Line up with pole with back against the wall</i></td>
-    <td align="center"><i>Running Left Click Jump Throw</i></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th colspan="2">🌟 B-Site God Flash 2</th>
-  </tr>
-  <tr>
-    <td align="center"><b>Position</b></td>
-    <td align="center"><b>Aim</b></td>
-  </tr>
-  <tr>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_2_pospng"/></td>
-    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_2_aim.png"/></td>
-  </tr>
-  <tr>
-    <td align="center"><i>Line up against middle pole</i></td>
-    <td align="center"><i>Left Click Jump Throw</i></td>
-  </tr>
-</table>
 
 </details>
 
@@ -329,10 +207,6 @@
 
 </details>
 
-### 🔴 Terrorist Side
-#### Mid
-* **Top Mid Smoke:** [Link](https://jumpthrow.pro/nades/0197a96d-c551-77ea-94fb-c01f7bf280da)
-* **Window Smoke:** [Link](https://jumpthrow.pro/nades/0197a96f-4a03-732d-b1a0-f456600a6101)
 
 #### Apartment
 * **Cat Smoke:** [Link](https://jumpthrow.pro/nades/0197cd67-91e7-775c-ba85-311bc30e6ea8)
@@ -340,11 +214,6 @@
 * **Site Flash:** [Standard](https://jumpthrow.pro/nades/0197cbf6-a16b-706c-9085-492969ee0822) | [Safer](https://jumpthrow.pro/nades/0197ab35-3d52-768e-adb9-5bc77af30934)
 * **Catwalk:** [HE](https://jumpthrow.pro/nades/0197cce4-32a2-753b-98fc-ff75c31ef686) | [Flash](https://jumpthrow.pro/nades/0197afa2-46d2-709f-8e3f-a08aecaaed6c)
 
-#### A Site
-* **Stairs Smoke (Mid-Click):** [Link](https://jumpthrow.pro/nades/0197a975-aaf0-747f-b66d-3ce4a3c5e815)
-* **Jungle Smoke:** [Link](https://jumpthrow.pro/nades/0197a96e-b602-775c-b85a-8e7686bf7284)
-* **CT Smoke:** [Link](https://jumpthrow.pro/nades/0197a9be-08fe-7510-a519-6b020228ca01)
-* **God Flash:** [Link](https://jumpthrow.pro/nades/0197ad4f-c728-7112-99ac-428b6ed63845)
 
 ### 🔵 Counter-Terrorist Side
 * **Connector Lurk Smoke:** [Link](https://jumpthrow.pro/nades/0197a96e-254a-777a-bef6-fd00e2709679)

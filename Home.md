@@ -274,8 +274,6 @@
   </tr>
 </table>
 
-=========== WORKING AREA ============
-
 ## B Site
 <table>
   <tr>
@@ -294,6 +292,26 @@
     <td align="center"><i>Left Click Throw</i></td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <th colspan="2">🌟 B-Site God Flash (All but Cat)</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_2_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/b_site_god_flash_2_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Stand against middle pole</i></td>
+    <td align="center"><i>Left Click Jump Throw</i></td>
+  </tr>
+</table>
+
+=========== WORKING AREA ============
 
 </details>
 

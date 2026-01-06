@@ -331,30 +331,7 @@
   </tr>
 </table>
 
-=========== WORKING AREA ============
-
 </details>
-
-<details>
-<summary>🔵 Counter-Terrorist Side</summary>
-
-
-
-</details>
-
-
-#### Apartment
-* **Cat Smoke:** [Link](https://jumpthrow.pro/nades/0197cd67-91e7-775c-ba85-311bc30e6ea8)
-* **Van Molly:** [Link](https://jumpthrow.pro/nades/0197a9bb-1640-71fe-9ecd-b9599107d941)
-* **Site Flash:** [Standard](https://jumpthrow.pro/nades/0197cbf6-a16b-706c-9085-492969ee0822) | [Safer](https://jumpthrow.pro/nades/0197ab35-3d52-768e-adb9-5bc77af30934)
-* **Catwalk:** [HE](https://jumpthrow.pro/nades/0197cce4-32a2-753b-98fc-ff75c31ef686) | [Flash](https://jumpthrow.pro/nades/0197afa2-46d2-709f-8e3f-a08aecaaed6c)
-
-
-### 🔵 Counter-Terrorist Side
-* **Connector Lurk Smoke:** [Link](https://jumpthrow.pro/nades/0197a96e-254a-777a-bef6-fd00e2709679)
-* **CT HE (from Jungle):** [Link](https://jumpthrow.pro/nades/0197afa2-4bb4-75fe-a678-369b76b7c50e)
-* **Timings:** Top Mid (8s) | A Ramp (8s) | B Apps (13s) | B Short (12s)
-
 
 ## 🎢 Overpass
 <details>
@@ -422,6 +399,8 @@
 
 ### 🔴 Terrorist Side
 #### Mid
+=========== WORKING AREA ============
+
 * **Cave Smoke:** [Link](https://jumpthrow.pro/nades/0197c641-fe9d-7329-b75a-497fe06af988)
 * **Donut Smoke:** [Link](https://jumpthrow.pro/nades/019902eb-595d-70ae-b037-731123d93939)
 * **Mid Flash (Very Safe):** [Link](https://jumpthrow.pro/nades/0197a968-b662-729b-8c10-4eaddb0f197b)

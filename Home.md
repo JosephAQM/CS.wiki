@@ -133,6 +133,7 @@
   </tr>
 </table>
 
+
 #### Apps Lurk
 * **Balcony Smoke/Flash** 🔗 [Smoke](https://jumpthrow.pro/nades/0197ab3b-4b70-715e-a6b9-3cbd52578ef6) | [Flash](https://jumpthrow.pro/nades/0197afaf-4c6e-7587-9208-2d708d67640c)
 * **Pit Molly** 🔗 [Link](https://jumpthrow.pro/nades/019869d0-9545-7329-ab78-9bb7daa838ac)
@@ -246,14 +247,34 @@
   <tr>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_pos.png"/><details>
 <summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_pos_zoom_out.png"/>
-<br>Jam into corner of wall trim.</details></td>
+<br>Last vertical wall trim</details></td>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/jungle_smoke_aim.png"/></td>
   </tr>
   <tr>
-    <td align="center"><i>Align with Center of the wall trim</i></td>
+    <td align="center"><i>Jam into corner of wall trim</i></td>
     <td align="center"><i>Left Click Throw</i></td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <th colspan="2">Lamp Flash</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Position</b></td>
+    <td align="center"><b>Aim</b></td>
+  </tr>
+  <tr>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/a_site_lamp_flash_pos.png"/></td>
+    <td><img src="/JosephAQM/CS/raw/main/mirage/t/a_site_lamp_flash_aim.png"/></td>
+  </tr>
+  <tr>
+    <td align="center"><i>Stand against middle of the door</i></td>
+    <td align="center"><i>Left Click Throw</i></td>
+  </tr>
+</table>
+
+=========== WORKING AREA ============
 
 ## B Site
 

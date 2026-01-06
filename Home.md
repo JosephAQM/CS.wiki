@@ -258,7 +258,7 @@
 
 <table>
   <tr>
-    <th colspan="2">Lamp Flash</th>
+    <th colspan="2">🌟 Lamp Flash</th>
   </tr>
   <tr>
     <td align="center"><b>Position</b></td>

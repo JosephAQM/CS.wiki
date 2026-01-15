@@ -304,7 +304,7 @@
   <tr>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/market_window_smoke_pos.png"/></td>
     <td><img src="/JosephAQM/CS/raw/main/mirage/t/market_window_smoke_aim.png"/><details>
-<summary><i>Zoom Out</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/market_window_smoke_aim_zoom.png"/>
+<summary><i>Zoom In</i></summary> <img src="/JosephAQM/CS/raw/main/mirage/t/market_window_smoke_aim_zoom.png"/>
 <br>Aim at shadow corner</details></td>
   </tr>
   <tr>
